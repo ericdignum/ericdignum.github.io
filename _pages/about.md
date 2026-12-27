@@ -16,8 +16,6 @@ Currently, I study how households recover from natural disasters, and what a dis
 
 In the long run, I want to help build models that show who benefits from a policy, who does not, and why, before it is introduced. In my view, that requires combining insights from economics, psychology and sociology with real data, and moving from correlation to causation.
 
-**News:** I am convening the session [Simulating disaster impacts and recovery: households, firms and their interactions](https://meetingorganizer.copernicus.org/EGU27/session/61634) (NH9.7) at EGU 2027 in Vienna, 4-9 April 2027. Abstracts can be submitted until 12 January 2027, 13:00 CET.
-
 Besides science, I climb, run, and like to do roadtrips.
 
 
