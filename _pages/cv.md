@@ -19,6 +19,10 @@ Education
 
 Work experience
 ======
+* **2025-present: Postdoc in Computational Social Science**
+  * Agent-based modelling of the impact of natural disasters on households
+  * Vienna University of Economics and Business (WU Vienna), Institute of Transport and Logistics Management
+
 * **2023-2025: Postdoc in Computational Science** 
   * Complex systems analysis of well-being
   * University of Amsterdam, Computational Science Lab
@@ -69,6 +73,6 @@ Teaching
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-<!-- Service and leadership
+Service
 ======
-* Currently signed in to 43 different slack teams -->
+* Convener of the session "Simulating disaster impacts and recovery: households, firms and their interactions" (NH9.7), EGU General Assembly 2027, Vienna
