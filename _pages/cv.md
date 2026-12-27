@@ -19,7 +19,7 @@ Education
 
 Work experience
 ======
-* **2025-present: Postdoc in Computational Social Science**
+* **2025-present: Postdoc in Computational Science**
   * Agent-based modelling of the impact of natural disasters on households
   * Vienna University of Economics and Business (WU Vienna), Institute of Transport and Logistics Management
 
